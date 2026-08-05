@@ -1,0 +1,403 @@
+/* ==========================
+   Beit Al Shawarma
+   Style.css - Part 1
+========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Cairo',sans-serif;
+    background:#efe5d1;
+    overflow-x:hidden;
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    position:relative;
+}
+
+/* خلفية ناعمة */
+.background{
+    position:fixed;
+    inset:0;
+    background:
+        radial-gradient(circle at top right,#ffffff99 0%,transparent 35%),
+        radial-gradient(circle at bottom left,#fff7eb 0%,transparent 40%),
+        linear-gradient(180deg,#f7f0df,#efe5d1);
+    z-index:-2;
+}
+
+/* الكارت */
+.card{
+
+    width:min(92%,480px);
+
+    background:#fffdf8;
+
+    border-radius:35px;
+
+    padding:45px 30px;
+
+    border:4px solid #7d2331;
+
+    box-shadow:
+    0 20px 50px rgba(0,0,0,.18);
+
+    text-align:center;
+
+    position:relative;
+
+    overflow:hidden;
+}
+
+/* زخارف */
+
+.top-decoration,
+.bottom-decoration{
+
+    position:absolute;
+
+    left:0;
+
+    width:100%;
+
+    height:70px;
+
+    background:
+    linear-gradient(90deg,#7d2331,#a32b42,#7d2331);
+
+}
+
+.top-decoration{
+
+    top:0;
+
+    border-bottom-left-radius:70px;
+
+    border-bottom-right-radius:70px;
+
+}
+
+.bottom-decoration{
+
+    bottom:0;
+
+    border-top-left-radius:70px;
+
+    border-top-right-radius:70px;
+
+}
+
+/* اللوجو */
+
+.logo{
+
+    margin-top:30px;
+
+    margin-bottom:20px;
+
+}
+
+.logo img{
+
+    width:160px;
+
+    max-width:100%;
+
+    filter:drop-shadow(0 10px 20px rgba(0,0,0,.15));
+
+}
+
+/* ==========================
+   Part 2
+========================== */
+
+/* العنوان */
+
+h1{
+
+    color:#7d2331;
+
+    font-size:42px;
+
+    font-weight:900;
+
+    margin-top:10px;
+
+    margin-bottom:10px;
+
+}
+
+.subtitle{
+
+    color:#7d2331;
+
+    font-size:17px;
+
+    margin-bottom:35px;
+
+    opacity:.85;
+
+}
+
+/* السوشيال */
+
+.social-box{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:18px;
+
+}
+
+.social-box a{
+
+    text-decoration:none;
+
+    color:#7d2331;
+
+    background:#f7efe0;
+
+    border:2px solid #d8b77d;
+
+    border-radius:18px;
+
+    padding:16px 20px;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+    transition:.35s;
+
+    font-weight:700;
+
+    font-size:17px;
+
+}
+
+.social-box a:hover{
+
+    background:#7d2331;
+
+    color:white;
+
+    transform:translateY(-4px);
+
+    box-shadow:0 12px 25px rgba(125,35,49,.25);
+
+}
+
+.social-box i{
+
+    width:45px;
+
+    height:45px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    border-radius:50%;
+
+    background:#7d2331;
+
+    color:white;
+
+    font-size:20px;
+
+    flex-shrink:0;
+
+}
+
+.social-box a:hover i{
+
+    background:white;
+
+    color:#7d2331;
+
+}
+
+/* ==========================
+   Part 3
+========================== */
+
+/* صندوق العنوان */
+
+.address{
+
+    margin-top:40px;
+
+    background:#7d2331;
+
+    color:#fff;
+
+    padding:18px 22px;
+
+    border-radius:18px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    gap:12px;
+
+    font-size:18px;
+
+    font-weight:700;
+
+    box-shadow:0 10px 25px rgba(125,35,49,.25);
+
+}
+
+.address i{
+
+    font-size:24px;
+
+    color:#f5d28b;
+
+}
+
+/* زخارف ذهبية */
+
+.card::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:120px;
+
+    left:-90px;
+
+    width:180px;
+
+    height:180px;
+
+    border:3px solid rgba(212,175,55,.18);
+
+    border-radius:50%;
+
+}
+
+.card::after{
+
+    content:"";
+
+    position:absolute;
+
+    bottom:120px;
+
+    right:-90px;
+
+    width:180px;
+
+    height:180px;
+
+    border:3px solid rgba(212,175,55,.18);
+
+    border-radius:50%;
+
+}
+
+/* Responsive */
+
+@media(max-width:600px){
+
+    .card{
+
+        width:94%;
+
+        padding:35px 20px;
+
+    }
+
+    h1{
+
+        font-size:34px;
+
+    }
+
+    .subtitle{
+
+        font-size:15px;
+
+    }
+
+    .social-box a{
+
+        font-size:15px;
+
+        padding:14px 16px;
+
+    }
+
+    .logo img{
+
+        width:130px;
+
+    }
+
+}
+
+/* ==========================
+   Part 4
+========================== */
+
+/* تأثيرات بسيطة */
+
+.logo img{
+    transition:0.4s;
+}
+
+.logo img:hover{
+    transform:scale(1.06) rotate(-2deg);
+}
+
+.social-box a{
+    position:relative;
+    overflow:hidden;
+}
+
+.social-box a::before{
+    content:"";
+    position:absolute;
+    left:-120%;
+    top:0;
+    width:100%;
+    height:100%;
+    background:rgba(255,255,255,.25);
+    transform:skewX(-25deg);
+    transition:.6s;
+}
+
+.social-box a:hover::before{
+    left:130%;
+}
+
+.address{
+    transition:.35s;
+}
+
+.address:hover{
+    transform:translateY(-3px);
+    box-shadow:0 18px 35px rgba(0,0,0,.18);
+}
+
+/* Scroll */
+
+html{
+    scroll-behavior:smooth;
+}
